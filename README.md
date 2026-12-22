@@ -62,3 +62,4 @@ Learn the low filter first and leave the high filter off for a week. Set the low
 Universal Audio and Pultec are trademarks of their respective owners. The HLF-3C plugin is an emulation of the original passive filter hardware, and this page is an independent write-up with no affiliation to the vendor.
 
 <!-- m:ef8a719680 -->
+
